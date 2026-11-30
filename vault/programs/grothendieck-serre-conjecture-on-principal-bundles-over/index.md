@@ -26,7 +26,8 @@ For every commutative Noetherian regular local ring R, with fraction field K=Fra
 ## Steps
 
 - [[programs/grothendieck-serre-conjecture-on-principal-bundles-over/pm-162-formalize|Formalize Grothendieck–Serre Conjecture on Principal Bundles over Regular Local Rings in Lean 4]] `verified` · w20
-- [[programs/grothendieck-serre-conjecture-on-principal-bundles-over/pm-162-frontier|Map barriers, subcases & attack frontier for Grothendieck–Serre Conjecture on Principal Bundles over Regular Local Rings]] `open` · w30
+- [[programs/grothendieck-serre-conjecture-on-principal-bundles-over/pm-162-frontier|Map barriers, subcases & attack frontier for Grothendieck–Serre Conjecture on Principal Bundles over Regular Local Rings]] `verified` · w30
+- [[programs/grothendieck-serre-conjecture-on-principal-bundles-over/task_b8b51a3e9a5d7c4d|Check the generic-triviality formal interface]] `verified` · w10
 
 <!-- agihome:end -->
 

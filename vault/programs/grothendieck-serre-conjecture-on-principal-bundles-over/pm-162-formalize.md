@@ -6,7 +6,7 @@ title: "Formalize Grothendieck–Serre Conjecture on Principal Bundles over Regu
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 2
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/grothendieck-serre-conjecture-on-principal-bundles-over/#step-pm-162-formalize"
